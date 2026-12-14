@@ -259,4 +259,4 @@ NRF principles: engaged partnership · tiered response · scalable/flexible/adap
 - [[IS0100c_SM.pdf|IS-100.c]] · [[IS0200c SM.pdf|IS-200.c]] (ICS)
 - [[EPA400.pdf|EPA400.pdf]] (older copy already in Documents)
 - [[101926 EPA400 transcript.pdf|10/19 lecture transcript]] · [[Lecture 9 EPA 400.pptx|EPA 400 slides]]
-- Lectures: [[090226]] · [[090926]] · [[091426]] · [[091626]] · [[092126]] · [[092426]] · [[093026]] · [[100526]] · [[100726]] · [[101226]] · [[101426]] · [[101926]]
+- Lectures: [[090226]] · [[090926]] · [[091426]] · [[091626]] · [[092126]] · [[092426]] · [[093026]] · [[100526]] · [[100726]] · [[101226]] · [[101426]] · [[101926]] · [[102626]]

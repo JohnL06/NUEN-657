@@ -1,6 +1,6 @@
 {
-  "collapse-filter": true,
-  "search": "-Tag:#Lecture  ",
+  "collapse-filter": false,
+  "search": "-Tag:#Lecture  NEST",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -116,6 +116,6 @@
   "repelStrength": 10.4662789511274,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.3104867613883316,
+  "scale": 0.4732428478951218,
   "close": false
 }
